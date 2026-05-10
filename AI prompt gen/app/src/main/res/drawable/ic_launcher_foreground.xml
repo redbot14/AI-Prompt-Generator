@@ -1,0 +1,23 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Main sparkle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24L60.18,42.82L78,48L60.18,53.18L54,72L47.82,53.18L30,48L47.82,42.82Z"/>
+
+    <!-- Small sparkle top-right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:alpha="0.7"
+        android:pathData="M78,30L81.09,39.91L90,42L81.09,44.09L78,54L74.91,44.09L66,42L74.91,39.91Z"/>
+
+    <!-- Small sparkle bottom-left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:alpha="0.5"
+        android:pathData="M36,60L38.45,67.55L46,70L38.45,72.45L36,80L33.55,72.45L26,70L33.55,67.55Z"/>
+</vector>

@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "114323273118",
+    "firebase_url": "https://ai-prompt-generator-7c9d6-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "ai-prompt-generator-7c9d6",
+    "storage_bucket": "ai-prompt-generator-7c9d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114323273118:android:8fd1a2e17c5d6abb3e928f",
+        "android_client_info": {
+          "package_name": "com.aipromptgenerater.luxora"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "114323273118-6am21rr6kmduf48hv08iag02kdjfpc2i.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHMwXeZExNq2Scjj5EMX9XCIpyfIjwC74"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "114323273118-6am21rr6kmduf48hv08iag02kdjfpc2i.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

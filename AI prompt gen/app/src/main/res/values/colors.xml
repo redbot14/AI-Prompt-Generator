@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1B6EF3</color>
+    <color name="ic_launcher_foreground">#FFFFFF</color>
+
+    <!-- Primary -->
+    <color name="primary">#1B6EF3</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#EBF1FF</color>
+
+    <!-- Surface -->
+    <color name="surface">#FDFBFF</color>
+    <color name="surface_dark">#111318</color>
+
+    <!-- Splash -->
+    <color name="splash_background">#111318</color>
+</resources>
